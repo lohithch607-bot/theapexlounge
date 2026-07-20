@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Apex Lounge | Premium Barber Shop</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <meta name="description" content="Precision. Style. The Apex Standard. A premium barbershop experience.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">APEX LOUNGE</a>
+            </div>
+            <nav class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#why-apex">Why Apex</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-cta">
+                <button class="btn btn-primary" onclick="openModal()">BOOK NOW</button>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#services" onclick="toggleMobileMenu()">Services</a>
+            <a href="#gallery" onclick="toggleMobileMenu()">Gallery</a>
+            <a href="#why-apex" onclick="toggleMobileMenu()">Why Apex</a>
+            <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content fade-in">
+            <h1>PRECISION. STYLE.<br><span class="text-accent">THE APEX STANDARD.</span></h1>
+            <p>Elevating the art of grooming with master craftsmanship and a premium atmosphere.</p>
+            <button class="btn btn-primary btn-large" onclick="openModal()">EXPERIENCE APEX</button>
+        </div>
+    </section>
+
+    <!-- Services & Pricing -->
+    <section class="services" id="services">
+        <div class="section-container fade-in">
+            <h2 class="section-title">SERVICES & PRICING</h2>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Haircut</h3>
+                        <span class="price">$35</span>
+                    </div>
+                    <p>Precision cut, styled to perfection, complete with a neck shave and hot towel finish.</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Beard Trim</h3>
+                        <span class="price">$20</span>
+                    </div>
+                    <p>Expert shaping and lining, finished with premium beard oil and balm.</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Hot Towel Shave</h3>
+                        <span class="price">$45</span>
+                    </div>
+                    <p>Traditional straight razor shave with essential oils and hot towels for ultimate relaxation.</p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Haircut + Beard Combo</h3>
+                        <span class="price">$50</span>
+                    </div>
+                    <p>The ultimate grooming package. Full haircut and comprehensive beard detailing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="section-container fade-in">
+            <h2 class="section-title">THE CRAFT</h2>
+            <div class="masonry-grid">
+                <div class="masonry-item">
+                    <img src="assets/images/gallery_1_1784536465019.png" alt="Apex Fade Haircut">
+                </div>
+                <div class="masonry-item">
+                    <img src="assets/images/gallery_2_1784536476588.png" alt="Hot Towel Shave">
+                </div>
+                <div class="masonry-item">
+                    <img src="assets/images/gallery_3_1784536489064.png" alt="Textured Crop">
+                </div>
+                <div class="masonry-item">
+                    <img src="assets/images/gallery_4_1784536502242.png" alt="Barber Tools">
+                </div>
+                <div class="masonry-item">
+                    <img src="assets/images/gallery_1_1784536465019.png" alt="Premium Haircut">
+                </div>
+                <div class="masonry-item">
+                    <img src="assets/images/gallery_3_1784536489064.png" alt="Clean Lineup">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Apex -->
+    <section class="why-apex" id="why-apex">
+        <div class="section-container fade-in">
+            <h2 class="section-title">WHY CHOOSE APEX</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-container">
+                        <i data-feather="scissors"></i>
+                    </div>
+                    <h3>Master Barbers</h3>
+                    <p>Highly trained professionals dedicated to the craft.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-container">
+                        <i data-feather="clock"></i>
+                    </div>
+                    <h3>No-Wait Booking</h3>
+                    <p>Your time is valuable. Book online, walk straight to the chair.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-container">
+                        <i data-feather="star"></i>
+                    </div>
+                    <h3>Premium Products</h3>
+                    <p>We use only the finest styling and grooming products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-container fade-in">
+            <div class="footer-brand">
+                <h2>APEX LOUNGE</h2>
+                <p>The standard in men's grooming.</p>
+            </div>
+            <div class="footer-info">
+                <div class="info-block">
+                    <h4>LOCATION</h4>
+                    <p>123 Luxury Ave<br>Downtown, NY 10001</p>
+                </div>
+                <div class="info-block">
+                    <h4>HOURS</h4>
+                    <p>Mon - Fri: 9AM - 8PM<br>Sat - Sun: 10AM - 6PM</p>
+                </div>
+                <div class="info-block">
+                    <h4>CONTACT</h4>
+                    <p>(555) 123-4567<br>hello@apexlounge.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Apex Lounge. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i data-feather="instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="booking-modal" onclick="closeModalOnOutsideClick(event)">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()"><i data-feather="x"></i></button>
+            <h2 class="section-title">BOOK YOUR APPOINTMENT</h2>
+            <form id="booking-form" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" required placeholder="(555) 000-0000">
+                </div>
+                <div class="form-group">
+                    <label for="service">Preferred Service</label>
+                    <select id="service" required>
+                        <option value="">Select a service</option>
+                        <option value="haircut">Haircut ($35)</option>
+                        <option value="beard">Beard Trim ($20)</option>
+                        <option value="shave">Hot Towel Shave ($45)</option>
+                        <option value="combo">Haircut + Beard Combo ($50)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="time">Preferred Time</label>
+                    <input type="datetime-local" id="time" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">CONFIRM BOOKING</button>
+            </form>
+            <div id="form-success" class="form-success hidden">
+                <h3><i data-feather="check-circle"></i> Booking Confirmed!</h3>
+                <p>We'll see you at The Apex Lounge.</p>
+                <button class="btn btn-primary" onclick="closeModal()">CLOSE</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
